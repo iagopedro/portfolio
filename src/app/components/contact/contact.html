@@ -1,0 +1,15 @@
+<section id="contato" class="contact">
+  <div class="container">
+    <h2>Contato</h2>
+    <p class="section-subtitle">Vamos conversar? Entre em contato por qualquer um dos canais abaixo.</p>
+
+    <div class="contact-links">
+      @for (link of contactLinks; track link.label) {
+        <a [href]="link.url" target="_blank" rel="noopener" class="contact-item">
+          <mat-icon>{{ link.icon }}</mat-icon>
+          <span>{{ link.label }}</span>
+        </a>
+      }
+    </div>
+  </div>
+</section>

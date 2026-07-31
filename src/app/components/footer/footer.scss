@@ -1,0 +1,16 @@
+.footer {
+  padding: 32px 0;
+  background: var(--color-primary-dark);
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.footer-content {
+  text-align: center;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+
+  p {
+    font-size: 0.9rem;
+  }
+}

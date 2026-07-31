@@ -1,0 +1,40 @@
+.about {
+  padding: 80px 0;
+  background: var(--color-background);
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.about-text {
+  p {
+    color: var(--color-text-secondary);
+    font-size: 1.02rem;
+    margin-bottom: 16px;
+    line-height: 1.7;
+  }
+}
+
+.about-skills {
+  h3 {
+    font-size: 1.1rem;
+    margin-bottom: 16px;
+    color: var(--color-text);
+  }
+
+  mat-chip {
+    --mdc-chip-label-text-color: var(--color-primary-dark);
+    --mdc-chip-elevated-container-color: #f9eef0;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}

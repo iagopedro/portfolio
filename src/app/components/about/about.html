@@ -1,0 +1,32 @@
+<section id="sobre" class="about">
+  <div class="container">
+    <h2>Sobre Mim</h2>
+    <p class="section-subtitle">Um pouco sobre minha trajetória e habilidades</p>
+
+    <div class="about-content">
+      <div class="about-text">
+        <p>
+          Sou um desenvolvedor web apaixonado por criar soluções digitais
+          eficientes e elegantes. Tenho experiência com desenvolvimento
+          front-end e back-end, sempre buscando as melhores práticas e
+          tecnologias modernas.
+        </p>
+        <p>
+          Atualmente focado em aplicações Angular, busco entregar
+          interfaces rápidas, acessíveis e com excelente experiência de uso.
+          Acredito que código limpo e bem estruturado é a base de
+          qualquer projeto de sucesso.
+        </p>
+      </div>
+
+      <div class="about-skills">
+        <h3>Tecnologias</h3>
+        <mat-chip-set>
+          @for (skill of skills; track skill) {
+            <mat-chip>{{ skill }}</mat-chip>
+          }
+        </mat-chip-set>
+      </div>
+    </div>
+  </div>
+</section>
