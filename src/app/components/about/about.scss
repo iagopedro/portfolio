@@ -27,8 +27,8 @@
   }
 
   mat-chip {
-    --mdc-chip-label-text-color: var(--color-primary-dark);
-    --mdc-chip-elevated-container-color: #f9eef0;
+    --mdc-chip-label-text-color: var(--color-primary);
+    --mdc-chip-elevated-container-color: var(--color-tag-bg);
   }
 }
 

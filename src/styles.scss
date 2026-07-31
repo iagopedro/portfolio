@@ -1,7 +1,7 @@
 @use '@angular/material' as mat;
 
-// Custom theme based on the burgundy from the profile photo
-$portfolio-theme: mat.define-theme(
+// Light theme
+$portfolio-theme-light: mat.define-theme(
   (
     color: (
       theme-type: light,
@@ -10,6 +10,17 @@ $portfolio-theme: mat.define-theme(
   )
 );
 
+// Dark theme
+$portfolio-theme-dark: mat.define-theme(
+  (
+    color: (
+      theme-type: dark,
+      primary: mat.$red-palette,
+    ),
+  )
+);
+
+// Light mode variables (default)
 :root {
   --color-primary: #7a2233;
   --color-primary-light: #a03050;
@@ -20,14 +31,38 @@ $portfolio-theme: mat.define-theme(
   --color-text-secondary: #555555;
   --color-border: #e8e0e0;
   --color-card-bg: #ffffff;
+  --color-header-bg: rgba(255, 255, 255, 0.95);
+  --color-tag-bg: #f9eef0;
   --shadow-sm: 0 1px 3px rgba(122, 34, 51, 0.08);
   --shadow-md: 0 4px 12px rgba(122, 34, 51, 0.1);
   --radius: 8px;
   --max-width: 1100px;
 }
 
+// Dark mode variables
+:root.dark {
+  --color-primary: #d4566a;
+  --color-primary-light: #e87a8e;
+  --color-primary-dark: #b3404f;
+  --color-surface: #1a1a1f;
+  --color-background: #121215;
+  --color-text: #e8e8ec;
+  --color-text-secondary: #a0a0aa;
+  --color-border: #2a2a33;
+  --color-card-bg: #1e1e24;
+  --color-header-bg: rgba(18, 18, 21, 0.95);
+  --color-tag-bg: #2a1e22;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+// Apply Material themes conditionally
 html {
-  @include mat.all-component-themes($portfolio-theme);
+  @include mat.all-component-themes($portfolio-theme-light);
+}
+
+html.dark {
+  @include mat.all-component-colors($portfolio-theme-dark);
 }
 
 * {
@@ -47,6 +82,7 @@ body {
   background-color: var(--color-background);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s, color 0.3s;
 }
 
 a {
@@ -78,7 +114,7 @@ h3 {
 h2 {
   font-size: 2rem;
   margin-bottom: 12px;
-  color: var(--color-primary-dark);
+  color: var(--color-primary);
 }
 
 .section-subtitle {
